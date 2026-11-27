@@ -1,45 +1,35 @@
-def merge(arr, l, m, r):
-    n1 = m - l + 1
-    n2 = r - m
-
-    L = [0] * n1
-    R = [0] * n2
-
-    for i in range(n1):
-        L[i] = arr[l + i]
-    for j in range(n2):
-        R[j] = arr[m + 1 + j]
-
-    i = j = 0
-    k = l
-
-    while i < n1 and j < n2:
-        if L[i] <= R[j]:
-            arr[k] = L[i]
-            i += 1
-        else:
-            arr[k] = R[j]
-            j += 1
-        k += 1
-
-    while i < n1:
-        arr[k] = L[i]
-        i += 1
-        k += 1
-    while j < n2:
-        arr[k] = R[j]
-        j += 1
-        k += 1
-
-def mergeSort(arr, l, r):
-    if l < r:
-        m = l + (r - l) // 2
-        mergeSort(arr, l, m)
-        mergeSort(arr, m + 1, r)
-        merge(arr, l, m, r)
-
-arr = [12, 11, 13, 5, 6, 7]
-print("Given array is:", arr)
-
-mergeSort(arr, 0, len(arr) - 1)
-print("Sorted array is:", arr)
+from heapq import merge
+def merge_sort2(m):
+ """Sort list, using two part merge sort"""
+ if len(m) <= 1:
+ return m
+ # Determine the pivot point
+ middle = len(m) // 2
+ # Split the list at the pivot
+ left = m[:middle]
+ right = m[middle:]
+ # Sort recursively
+ right = merge_sort2(right)
+ left = merge_sort2(left)
+ # Merge and return
+ return list(merge(right, left))
+def merge_sort4(m):
+ """Sort list, using four part merge sort"""
+ if len(m) <= 4:
+ return sorted(m)
+ # Determine the pivot point
+ middle = len(m) // 2
+ leftMiddle = middle // 2
+ rightMiddle = middle + leftMiddle
+ # Split the list at the pivots
+ first = m[:leftMiddle]
+ second = m[leftMiddle:middle]
+ third = m[middle:rightMiddle]
+ last = m[rightMiddle:]
+ # Sort recursively
+ first = merge_sort4(first)
+ second = merge_sort4(second)
+ third = merge_sort4(third)
+ last = merge_sort4(last)
+ # Merge and return
+ return list(merge(first, second, third, last))
