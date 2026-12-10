@@ -12,9 +12,7 @@
 * **Командная разработка и Git:** работа с ветками, коммитами, разрешение конфликтов слияния (`merge`), проведение Code Review и работа с Pull Request на GitHub.
 
 #### Приколы: 
-
-<img src = "img/p1.jpg" height = '250px'>
-<img src = "img/p2.jpg" height = '250px'>
-<img src = "img/p3.jpg" height = '250px'>
-<img src = "img/p4.jpg" height = '250px'>
+|                    :---                        |                ---:                            |
+| <img src = "img/p1.jpg" height = '250px'>  |  <img src = "img/p2.jpg" height = '250px'> |
+| <img src = "img/p4.jpg" height = '250px'>  |  <img src = "img/p3.jpg" height = '250px'> |
 <img src = "img/p5.jpg" height = '250px'>
