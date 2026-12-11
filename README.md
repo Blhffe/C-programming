@@ -15,4 +15,4 @@
                         
 <img src = "img/p1.jpg" height = '250px'>    <img src = "img/p2.jpg" height = '250px'> 
 <img src = "img/p4.jpg" height = '350px'>    <img src = "img/p3.jpg" height = '350px'> 
-<img src = "img/p5.jpg" height = '250px'>    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBfLKQ0Wi2NVtTesXCO-T6YsufOGJ5Tia3Nm3khUPfsg&s=10">
+<img src = "img/p5.jpg" height = '250px'>    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBfLKQ0Wi2NVtTesXCO-T6YsufOGJ5Tia3Nm3khUPfsg&s=10" height='300px'>
